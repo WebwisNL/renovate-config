@@ -3,9 +3,17 @@
   "extends": ["config:best-practices"],
   "timezone": "Europe/Amsterdam",
   "minimumReleaseAge": "3 days",
+  "platformAutomerge": false,
+  "automergeSchedule": ["* 7-17 * * 1-5"],
   "osvVulnerabilityAlerts": true,
   "vulnerabilityAlerts": {
     "labels": ["security"]
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": false,
+    "minimumReleaseAge": null,
+    "schedule": ["* 0-5 * * *"]
   },
   "packageRules": [
     {
